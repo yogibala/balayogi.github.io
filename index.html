@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Balayogi | Portfolio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --accent: #2563eb;
+      --border: #d1d5db;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    .container {
+      width: min(920px, 92%);
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(160deg, #1d4ed8, #2563eb);
+      color: #fff;
+      padding: 4rem 0 3rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3rem);
+    }
+
+    .subtitle {
+      margin-top: .75rem;
+      font-size: 1.1rem;
+      opacity: .95;
+      max-width: 60ch;
+    }
+
+    main {
+      padding: 2rem 0 3rem;
+      display: grid;
+      gap: 1rem;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+    }
+
+    h2 {
+      margin: 0 0 .75rem;
+      font-size: 1.35rem;
+    }
+
+    ul {
+      margin: .25rem 0 0;
+      padding-left: 1.15rem;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      padding: 1.25rem 0 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Hi, I'm Balayogi</h1>
+      <p class="subtitle">I build practical web experiences and enjoy turning ideas into clean, user-friendly products.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>About Me</h2>
+      <p>I am a software enthusiast focused on creating reliable and accessible web applications.</p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <ul>
+        <li><strong>Portfolio Website</strong> - This personal site showcasing my work and skills.</li>
+        <li><strong>Web App Prototype</strong> - A responsive frontend for managing daily tasks.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Responsive Web Design</li>
+        <li>Git and GitHub</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:yogibala@example.com">yogibala@example.com</a></p>
+      <p>GitHub: <a href="https://github.com/yogibala">github.com/yogibala</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <small>&copy; 2026 Balayogi. All rights reserved.</small>
+  </footer>
+</body>
+</html>
